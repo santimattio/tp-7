@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <button onclick="crear()" class="EE">crear</button>
+        <button onclick="listar()" class="EE">listar</button>
+        <button onclick="buscar()" class="EE">buscar</button>
+    </nav>
+    <main>
+        <div id="crear" style="display: none;" class="dd">
+            <form>
+                <label for="nombre">nombre:</label>
+                <input type="text" id="nombre">
+                <br>
+                <label for="apellido">apellido:</label>
+                <input type="text" id="apellido">
+            </form>
+            <select id="curso">
+                <option value="">Seleccionar curso</option>
+                <option value="1A">1A</option>
+                <option value="1B">1B</option>
+                <option value="2A">2A</option>
+                <option value="2B">2B</option>
+                <option value="3A">3A</option>
+                <option value="3B">3B</option>
+                <option value="4A">4A</option>
+                <option value="4B">4B</option>
+                <option value="5A">5A</option>
+                <option value="5B">5B</option>
+                <option value="6A">6A</option>
+                <option value="6B">6B</option>
+                <option value="7A">7A</option>
+                <option value="7B">7B</option>
+            </select>
+            <form >   
+                <label for="nota1:">nota1:</label>
+                <input type="number" id="nota1">
+                <br>
+                <label for="nota2:">nota2:</label>
+                <input type="number" id="nota2">
+                <br>
+                <label for="nota3:">nota3:</label>
+                <input type="number" id="nota3">
+            </form>
+            <button onclick="enviar()" id="botonFormulario">enviar</button>
+        </div>
+
+
+
+
+        <div id="listar" style="display: none;" class="dd">
+            <button onclick="todo()" class="HD">Todos</button>
+            <button onclick="curso()"class="HD">xCurso</button>
+            <button onclick="promedio()"class="HD">xPromedio</button>
+            
+            
+            <div id="mCurso" style="display: none;">
+                <form action="">
+                    <select id="buscarcurso">
+                        <option value="">Seleccionar curso</option>
+                        <option value="1A">1A</option>
+                        <option value="1B">1B</option>
+                        <option value="2A">2A</option>
+                        <option value="2B">2B</option>
+                        <option value="3A">3A</option>
+                        <option value="3B">3B</option>
+                        <option value="4A">4A</option>
+                        <option value="4B">4B</option>
+                        <option value="5A">5A</option>
+                        <option value="5B">5B</option>
+                        <option value="6A">6A</option>
+                        <option value="6B">6B</option>
+                        <option value="7A">7A</option>
+                        <option value="7B">7B</option>
+                    </select>
+                </form>
+                <button onclick="mostrarCurso()" id="botonFormulario">enviar</button>
+            </div>
+
+
+            <div id="mPromedio" style="display: none;">
+                <form action="">
+                    <label for="">promedio:</label>
+                    <input type="Number" name="" id="busPromedio">
+                </form>
+                <button onclick="buscarPorPromedio()">Buscar</button>
+               
+            </div>
+            <div id="listado2"></div>
+        </div>
+
+
+        <div id="mTodo" style="display: none;">
+            
+        </div>
+    </div>
+
+
+
+        <div id="buscar" style="display: none;" class="dd">
+            <button onclick="mejPromedio()" class="EE">mejorprom</button>
+            <button onclick="mostrarNombre()"class="EE">por nombre</button>
+            <button onclick="gen()"class="EE">general</button>
+
+            <div id="conPorNombre" style="display: none;"> 
+                <form action="">
+                    <label for="">Nombre:</label>
+                    <input type="text" name="" id="busNombre">
+                </form>
+                <button onclick="porNombre()">Buscar</button>
+            </div>
+
+            <div id="resultado"></div>
+
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
